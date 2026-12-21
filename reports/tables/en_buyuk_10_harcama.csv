@@ -1,0 +1,11 @@
+,date,amount,category,description,payment_method
+1,2026-07-20,5800.0,Eğlence,Tatil - otel (Kaş),Kredi Kartı
+2,2026-09-02,4500.0,Eğitim,Veri analizi bootcamp kaydı,Nakit
+3,2026-05-08,3200.0,Diğer,Telefon ekran değişimi,Banka Kartı
+4,2026-11-27,3100.0,Giyim,Efsane Cuma - mont & bot,Kredi Kartı
+5,2026-03-18,2400.0,Giyim,Bayram alışverişi,Kredi Kartı
+6,2026-02-14,1850.0,Diğer,Sevgililer günü hediyesi,Kredi Kartı
+7,2026-07-21,1650.0,Ulaşım,Tatil - otobüs bileti,Banka Kartı
+8,2026-09-29,1489.23,Giyim,Mont,Nakit
+9,2026-11-01,1297.74,Market,Migros,Banka Kartı
+10,2026-06-28,1253.78,Giyim,Spor kıyafeti,Banka Kartı
