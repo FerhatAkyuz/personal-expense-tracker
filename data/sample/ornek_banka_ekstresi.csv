@@ -1,0 +1,11 @@
+Tarih,Tutar,Kategori,Açıklama,Ödeme_Yöntemi
+2026-12-01,13750,Kira,Aralık kirası,Havale/EFT
+2026-12-02,"412,35",Market,Migros,Kredi Kartı
+2026-12-03,85,Yeme-İçme,Kahve,Banka Kartı
+2026-12-03,400,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-12-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-12-06,-50,Market,İade (hatalı satır - negatif),Kredi Kartı
+2026-12-07,"1.250,00",Giyim,Kışlık bot,Kredi Kartı
+06.12.2026,300,Eğlence,Sinema (hatalı satır - tarih biçimi),Nakit
+2026-12-08,220,Kitap,Roman (hatalı satır - kategori),Nakit
+2026-12-10,1380.40,Faturalar,Doğalgaz faturası,Kredi Kartı
