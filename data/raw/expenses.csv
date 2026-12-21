@@ -1,0 +1,571 @@
+date,amount,category,description,payment_method
+2025-12-01,11000.0,Kira,Aylık kira,Havale/EFT
+2025-12-01,296.13,Market,CarrefourSA,Banka Kartı
+2025-12-01,1200.0,Sağlık,Spor salonu üyeliği,Banka Kartı
+2025-12-01,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2025-12-03,238.55,Market,Migros,Nakit
+2025-12-03,147.16,Yeme-İçme,Simit & çay,Banka Kartı
+2025-12-04,220.81,Market,A101,Kredi Kartı
+2025-12-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2025-12-07,706.4,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2025-12-08,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2025-12-09,215.69,Eğitim,Kitap (teknik),Kredi Kartı
+2025-12-10,632.68,Diğer,Ev eşyası,Nakit
+2025-12-10,1445.71,Faturalar,Doğalgaz faturası,Kredi Kartı
+2025-12-10,964.8,Market,A101,Nakit
+2025-12-11,122.37,Market,A101,Banka Kartı
+2025-12-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2025-12-12,557.6,Faturalar,Elektrik faturası,Kredi Kartı
+2025-12-12,187.6,Market,Şok,Kredi Kartı
+2025-12-13,204.6,Yeme-İçme,Döner,Nakit
+2025-12-14,371.81,Yeme-İçme,Pizza siparişi,Banka Kartı
+2025-12-15,909.59,Eğitim,Udemy kursu,Kredi Kartı
+2025-12-15,248.76,Faturalar,Su faturası,Kredi Kartı
+2025-12-15,501.87,Market,CarrefourSA,Nakit
+2025-12-15,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2025-12-16,177.9,Market,A101,Banka Kartı
+2025-12-17,355.5,Diğer,Kuaför,Banka Kartı
+2025-12-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2025-12-18,822.36,Eğitim,Udemy kursu,Banka Kartı
+2025-12-18,288.12,Market,CarrefourSA,Nakit
+2025-12-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2025-12-20,203.92,Yeme-İçme,Burger,Banka Kartı
+2025-12-21,393.88,Eğitim,Udemy kursu,Kredi Kartı
+2025-12-21,420.06,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2025-12-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2025-12-22,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2025-12-24,322.71,Market,A101,Kredi Kartı
+2025-12-25,278.48,Market,CarrefourSA,Nakit
+2025-12-27,373.16,Yeme-İçme,Burger,Banka Kartı
+2025-12-29,252.28,Market,Şok,Nakit
+2025-12-29,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-01-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-01-01,1200.0,Sağlık,Spor salonu üyeliği,Banka Kartı
+2026-01-01,347.17,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-01-03,764.63,Market,Şok,Nakit
+2026-01-03,570.44,Sağlık,Göz muayenesi,Banka Kartı
+2026-01-03,37.23,Ulaşım,Dolmuş,Banka Kartı
+2026-01-04,588.84,Market,Şok,Kredi Kartı
+2026-01-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-01-05,276.3,Diğer,Hediye,Banka Kartı
+2026-01-05,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-01-05,250.06,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-01-07,417.56,Ulaşım,Taksi,Nakit
+2026-01-08,97.27,Yeme-İçme,Kahve,Kredi Kartı
+2026-01-10,1107.34,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-01-11,558.87,Market,Pazar alışverişi,Kredi Kartı
+2026-01-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-01-12,541.87,Faturalar,Elektrik faturası,Kredi Kartı
+2026-01-12,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-01-15,233.2,Faturalar,Su faturası,Kredi Kartı
+2026-01-15,467.86,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-01-16,132.68,Market,BİM,Kredi Kartı
+2026-01-17,269.34,Eğlence,Sinema,Banka Kartı
+2026-01-17,641.05,Market,CarrefourSA,Banka Kartı
+2026-01-17,422.04,Yeme-İçme,Döner,Banka Kartı
+2026-01-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-01-18,303.65,Eğlence,Tiyatro,Kredi Kartı
+2026-01-18,426.11,Market,Şok,Kredi Kartı
+2026-01-18,553.34,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-01-19,121.73,Market,Migros,Banka Kartı
+2026-01-19,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-01-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-01-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-01-22,304.27,Sağlık,Göz muayenesi,Banka Kartı
+2026-01-22,387.72,Yeme-İçme,Burger,Kredi Kartı
+2026-01-25,275.91,Yeme-İçme,Döner,Kredi Kartı
+2026-01-26,196.03,Market,Migros,Banka Kartı
+2026-01-26,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-01-26,169.01,Yeme-İçme,Kahve,Kredi Kartı
+2026-01-27,291.04,Eğlence,Müze girişi,Banka Kartı
+2026-01-27,432.07,Ulaşım,Taksi,Kredi Kartı
+2026-01-27,351.58,Yeme-İçme,Döner,Banka Kartı
+2026-01-31,600.38,Market,Pazar alışverişi,Kredi Kartı
+2026-01-31,177.0,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-02-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-02-01,1200.0,Sağlık,Spor salonu üyeliği,Nakit
+2026-02-02,759.65,Market,BİM,Banka Kartı
+2026-02-02,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-02-04,179.23,Market,Pazar alışverişi,Kredi Kartı
+2026-02-04,232.3,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-02-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-02-05,630.01,Giyim,Ayakkabı,Kredi Kartı
+2026-02-05,401.39,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-02-06,137.02,Diğer,Kırtasiye,Banka Kartı
+2026-02-06,144.04,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-02-07,575.57,Diğer,Hediye,Banka Kartı
+2026-02-07,477.89,Market,Şok,Nakit
+2026-02-07,344.86,Ulaşım,Taksi,Banka Kartı
+2026-02-08,347.9,Market,Pazar alışverişi,Kredi Kartı
+2026-02-08,286.78,Yeme-İçme,Simit & çay,Nakit
+2026-02-09,362.74,Market,Şok,Kredi Kartı
+2026-02-09,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-02-09,263.39,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-02-10,365.15,Eğlence,Konser bileti,Nakit
+2026-02-10,1397.48,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-02-10,158.95,Market,CarrefourSA,Kredi Kartı
+2026-02-11,1151.63,Giyim,Tişört,Kredi Kartı
+2026-02-11,419.63,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-02-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-02-12,568.82,Faturalar,Elektrik faturası,Kredi Kartı
+2026-02-13,152.96,Yeme-İçme,Kahve,Kredi Kartı
+2026-02-14,1850.0,Diğer,Sevgililer günü hediyesi,Kredi Kartı
+2026-02-14,93.22,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-02-15,1138.34,Diğer,Hediye,Kredi Kartı
+2026-02-15,251.98,Faturalar,Su faturası,Kredi Kartı
+2026-02-15,280.17,Yeme-İçme,Pizza siparişi,Nakit
+2026-02-16,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-02-16,431.07,Yeme-İçme,Döner,Kredi Kartı
+2026-02-17,371.32,Yeme-İçme,Burger,Kredi Kartı
+2026-02-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-02-18,229.57,Eğlence,Kitap,Nakit
+2026-02-18,260.76,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-02-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-02-20,214.13,Market,Pazar alışverişi,Kredi Kartı
+2026-02-21,186.95,Yeme-İçme,Döner,Kredi Kartı
+2026-02-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-02-22,178.39,Ulaşım,Taksi,Banka Kartı
+2026-02-22,112.6,Yeme-İçme,Kahve,Banka Kartı
+2026-02-23,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-02-24,374.37,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-02-25,285.98,Market,BİM,Kredi Kartı
+2026-02-26,165.47,Yeme-İçme,Kahve,Kredi Kartı
+2026-02-27,353.79,Giyim,Mont,Kredi Kartı
+2026-02-28,495.74,Market,A101,Kredi Kartı
+2026-02-28,471.05,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-03-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-03-01,1200.0,Sağlık,Spor salonu üyeliği,Kredi Kartı
+2026-03-01,397.61,Yeme-İçme,Akşam yemeği - arkadaşlar,Nakit
+2026-03-02,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-03-04,430.73,Ulaşım,Taksi,Nakit
+2026-03-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-03-06,291.84,Eğlence,Tiyatro,Nakit
+2026-03-06,697.81,Yeme-İçme,Akşam yemeği - arkadaşlar,Banka Kartı
+2026-03-07,712.08,Market,Pazar alışverişi,Banka Kartı
+2026-03-07,265.11,Yeme-İçme,Burger,Nakit
+2026-03-08,369.53,Yeme-İçme,Burger,Kredi Kartı
+2026-03-09,253.05,Market,Şok,Kredi Kartı
+2026-03-09,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-03-09,440.04,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-03-10,755.28,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-03-10,132.78,Yeme-İçme,Simit & çay,Banka Kartı
+2026-03-11,198.83,Market,Migros,Banka Kartı
+2026-03-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-03-12,687.63,Faturalar,Elektrik faturası,Kredi Kartı
+2026-03-14,611.55,Giyim,Tişört,Banka Kartı
+2026-03-14,538.82,Market,BİM,Kredi Kartı
+2026-03-14,374.63,Yeme-İçme,Döner,Kredi Kartı
+2026-03-15,241.69,Faturalar,Su faturası,Kredi Kartı
+2026-03-15,519.01,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-03-16,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-03-16,140.71,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-03-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-03-18,134.2,Diğer,Kırtasiye,Kredi Kartı
+2026-03-18,2400.0,Giyim,Bayram alışverişi,Kredi Kartı
+2026-03-18,220.79,Market,Şok,Kredi Kartı
+2026-03-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-03-20,113.85,Sağlık,Vitamin,Banka Kartı
+2026-03-21,629.64,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-03-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-03-22,496.58,Market,Şok,Nakit
+2026-03-22,235.21,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-03-23,115.11,Market,CarrefourSA,Banka Kartı
+2026-03-23,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-03-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-03-28,511.06,Market,Migros,Kredi Kartı
+2026-03-30,510.03,Eğitim,Sertifika sınavı,Nakit
+2026-03-30,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-03-30,85.18,Ulaşım,Martı scooter,Banka Kartı
+2026-03-31,278.72,Yeme-İçme,Döner,Kredi Kartı
+2026-04-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-04-01,1200.0,Sağlık,Spor salonu üyeliği,Banka Kartı
+2026-04-03,590.52,Diğer,Kuaför,Banka Kartı
+2026-04-03,190.29,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-04-04,207.49,Diğer,Ev eşyası,Nakit
+2026-04-04,528.01,Eğlence,Konser bileti,Nakit
+2026-04-04,726.14,Market,BİM,Kredi Kartı
+2026-04-04,43.97,Ulaşım,Dolmuş,Kredi Kartı
+2026-04-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-04-05,988.95,Eğlence,Tiyatro,Kredi Kartı
+2026-04-05,374.02,Market,Pazar alışverişi,Kredi Kartı
+2026-04-05,203.6,Yeme-İçme,Döner,Kredi Kartı
+2026-04-06,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-04-06,159.74,Yeme-İçme,Simit & çay,Nakit
+2026-04-07,363.55,Yeme-İçme,Öğle yemeği,Banka Kartı
+2026-04-09,166.23,Yeme-İçme,Döner,Nakit
+2026-04-10,264.75,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-04-10,237.19,Market,Migros,Kredi Kartı
+2026-04-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-04-12,562.47,Faturalar,Elektrik faturası,Kredi Kartı
+2026-04-12,473.24,Market,A101,Kredi Kartı
+2026-04-13,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-04-14,86.05,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-04-15,251.96,Faturalar,Su faturası,Kredi Kartı
+2026-04-15,38.55,Ulaşım,Dolmuş,Nakit
+2026-04-15,715.64,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-04-17,258.44,Market,Şok,Banka Kartı
+2026-04-17,192.16,Yeme-İçme,Burger,Kredi Kartı
+2026-04-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-04-18,86.58,Yeme-İçme,Kahve,Kredi Kartı
+2026-04-19,601.3,Market,BİM,Banka Kartı
+2026-04-19,262.47,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-04-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-04-20,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-04-20,191.54,Yeme-İçme,Kahve,Kredi Kartı
+2026-04-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-04-22,99.49,Market,BİM,Kredi Kartı
+2026-04-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-04-25,391.92,Market,Migros,Kredi Kartı
+2026-04-26,616.42,Diğer,Ev eşyası,Nakit
+2026-04-26,390.79,Market,Pazar alışverişi,Nakit
+2026-04-26,322.83,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-04-27,242.7,Market,A101,Banka Kartı
+2026-04-27,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-04-29,498.15,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-04-30,449.42,Diğer,Kırtasiye,Banka Kartı
+2026-04-30,143.9,Yeme-İçme,Kahve,Nakit
+2026-05-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-05-01,1200.0,Sağlık,Spor salonu üyeliği,Nakit
+2026-05-02,555.3,Market,Migros,Kredi Kartı
+2026-05-03,401.52,Yeme-İçme,Burger,Kredi Kartı
+2026-05-04,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-05-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-05-07,105.67,Sağlık,Göz muayenesi,Banka Kartı
+2026-05-08,3200.0,Diğer,Telefon ekran değişimi,Banka Kartı
+2026-05-08,352.92,Ulaşım,Taksi,Banka Kartı
+2026-05-09,353.81,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-05-10,242.61,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-05-11,275.24,Market,A101,Nakit
+2026-05-11,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-05-11,461.68,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-05-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-05-12,579.14,Faturalar,Elektrik faturası,Kredi Kartı
+2026-05-13,332.72,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-05-14,299.44,Market,CarrefourSA,Kredi Kartı
+2026-05-15,260.56,Faturalar,Su faturası,Kredi Kartı
+2026-05-16,300.76,Market,Migros,Kredi Kartı
+2026-05-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-05-18,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-05-19,322.63,Eğlence,Tiyatro,Nakit
+2026-05-19,259.08,Market,BİM,Kredi Kartı
+2026-05-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-05-20,378.15,Yeme-İçme,Öğle yemeği,Banka Kartı
+2026-05-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-05-23,161.86,Yeme-İçme,Kahve,Banka Kartı
+2026-05-24,528.93,Eğlence,Konser bileti,Kredi Kartı
+2026-05-24,522.58,Market,A101,Kredi Kartı
+2026-05-24,141.61,Yeme-İçme,Kahve,Banka Kartı
+2026-05-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-05-25,405.34,Eğitim,İngilizce kursu taksiti,Nakit
+2026-05-25,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-05-25,402.54,Yeme-İçme,Burger,Kredi Kartı
+2026-05-26,201.92,Market,Pazar alışverişi,Banka Kartı
+2026-05-27,493.06,Market,A101,Banka Kartı
+2026-05-27,285.44,Ulaşım,Taksi,Nakit
+2026-05-28,753.51,Giyim,Kazak,Nakit
+2026-05-28,376.96,Sağlık,Göz muayenesi,Nakit
+2026-05-28,151.08,Ulaşım,Taksi,Banka Kartı
+2026-05-28,263.54,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-05-29,69.96,Market,Pazar alışverişi,Banka Kartı
+2026-05-30,260.92,Yeme-İçme,Burger,Banka Kartı
+2026-06-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-06-01,1200.0,Sağlık,Spor salonu üyeliği,Kredi Kartı
+2026-06-01,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-06-01,170.26,Yeme-İçme,Döner,Banka Kartı
+2026-06-03,247.47,Yeme-İçme,Döner,Kredi Kartı
+2026-06-04,46.92,Ulaşım,Martı scooter,Nakit
+2026-06-04,345.28,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-06-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-06-05,57.34,Ulaşım,Martı scooter,Banka Kartı
+2026-06-05,169.44,Yeme-İçme,Kahve,Kredi Kartı
+2026-06-06,188.25,Eğlence,Sinema,Kredi Kartı
+2026-06-06,110.9,Yeme-İçme,Simit & çay,Banka Kartı
+2026-06-07,508.31,Eğlence,Sinema,Banka Kartı
+2026-06-07,338.35,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-06-08,324.86,Diğer,Telefon tamiri,Kredi Kartı
+2026-06-08,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-06-10,232.87,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-06-11,306.61,Market,Pazar alışverişi,Banka Kartı
+2026-06-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-06-12,598.87,Faturalar,Elektrik faturası,Kredi Kartı
+2026-06-12,448.5,Yeme-İçme,Öğle yemeği,Kredi Kartı
+2026-06-13,461.14,Eğlence,Konser bileti,Banka Kartı
+2026-06-13,401.69,Market,CarrefourSA,Kredi Kartı
+2026-06-13,65.83,Yeme-İçme,Kahve,Kredi Kartı
+2026-06-14,641.85,Market,A101,Banka Kartı
+2026-06-15,243.31,Faturalar,Su faturası,Kredi Kartı
+2026-06-15,291.83,Market,Pazar alışverişi,Kredi Kartı
+2026-06-15,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-06-15,62.69,Ulaşım,Martı scooter,Nakit
+2026-06-16,327.1,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-06-17,116.55,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-06-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-06-19,310.47,Market,BİM,Banka Kartı
+2026-06-19,104.09,Ulaşım,Martı scooter,Banka Kartı
+2026-06-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-06-20,361.25,Market,A101,Banka Kartı
+2026-06-20,229.97,Yeme-İçme,Döner,Nakit
+2026-06-21,231.0,Diğer,Hediye,Banka Kartı
+2026-06-21,372.99,Market,Şok,Kredi Kartı
+2026-06-21,288.14,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-06-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-06-22,165.61,Market,BİM,Banka Kartı
+2026-06-22,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-06-22,387.79,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-06-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-06-27,219.46,Yeme-İçme,Döner,Kredi Kartı
+2026-06-28,1253.78,Giyim,Spor kıyafeti,Banka Kartı
+2026-06-28,904.2,Market,A101,Banka Kartı
+2026-06-28,380.17,Yeme-İçme,Döner,Kredi Kartı
+2026-06-29,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-06-30,322.34,Market,Pazar alışverişi,Kredi Kartı
+2026-07-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-07-01,65.5,Market,A101,Kredi Kartı
+2026-07-01,1200.0,Sağlık,Spor salonu üyeliği,Nakit
+2026-07-03,212.86,Diğer,Kırtasiye,Nakit
+2026-07-04,614.03,Market,BİM,Banka Kartı
+2026-07-04,502.79,Yeme-İçme,Burger,Kredi Kartı
+2026-07-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-07-05,127.36,Yeme-İçme,Kahve,Kredi Kartı
+2026-07-06,351.95,Eğitim,Kitap (teknik),Banka Kartı
+2026-07-06,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-07-07,570.23,Eğlence,Müze girişi,Nakit
+2026-07-07,380.11,Market,BİM,Banka Kartı
+2026-07-10,266.51,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-07-10,95.24,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-07-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-07-12,807.31,Faturalar,Elektrik faturası,Kredi Kartı
+2026-07-13,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-07-13,300.12,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-07-15,283.54,Faturalar,Su faturası,Kredi Kartı
+2026-07-15,120.84,Market,BİM,Banka Kartı
+2026-07-16,331.51,Yeme-İçme,Burger,Kredi Kartı
+2026-07-17,100.12,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-07-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-07-18,197.52,Sağlık,Göz muayenesi,Banka Kartı
+2026-07-18,181.37,Yeme-İçme,Simit & çay,Banka Kartı
+2026-07-19,145.75,Eğlence,Müze girişi,Banka Kartı
+2026-07-19,453.46,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-07-20,1069.93,Diğer,Telefon tamiri,Banka Kartı
+2026-07-20,5800.0,Eğlence,Tatil - otel (Kaş),Kredi Kartı
+2026-07-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-07-20,471.45,Market,A101,Kredi Kartı
+2026-07-20,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-07-20,392.6,Yeme-İçme,Yemeksepeti siparişi,Banka Kartı
+2026-07-21,1650.0,Ulaşım,Tatil - otobüs bileti,Banka Kartı
+2026-07-21,145.35,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-07-22,357.1,Diğer,Kırtasiye,Kredi Kartı
+2026-07-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-07-22,367.0,Market,Şok,Kredi Kartı
+2026-07-24,260.61,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-07-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-07-25,472.3,Market,Migros,Banka Kartı
+2026-07-25,253.71,Ulaşım,Taksi,Banka Kartı
+2026-07-25,264.71,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-07-26,241.16,Diğer,Telefon tamiri,Banka Kartı
+2026-07-26,250.63,Market,CarrefourSA,Kredi Kartı
+2026-07-27,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-07-28,508.38,Market,BİM,Nakit
+2026-07-29,175.15,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-07-30,166.45,Market,A101,Banka Kartı
+2026-08-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-08-01,219.78,Market,CarrefourSA,Kredi Kartı
+2026-08-01,1200.0,Sağlık,Spor salonu üyeliği,Kredi Kartı
+2026-08-02,41.83,Ulaşım,Martı scooter,Nakit
+2026-08-02,167.07,Yeme-İçme,Döner,Banka Kartı
+2026-08-03,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-08-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-08-05,236.13,Market,BİM,Nakit
+2026-08-07,236.25,Eğlence,Kitap,Banka Kartı
+2026-08-08,291.0,Yeme-İçme,Burger,Kredi Kartı
+2026-08-09,1051.98,Market,Migros,Banka Kartı
+2026-08-09,61.58,Ulaşım,Dolmuş,Nakit
+2026-08-09,251.33,Yeme-İçme,Burger,Kredi Kartı
+2026-08-10,229.51,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-08-10,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-08-11,212.04,Yeme-İçme,Kahve,Kredi Kartı
+2026-08-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-08-12,713.97,Faturalar,Elektrik faturası,Kredi Kartı
+2026-08-12,50.32,Ulaşım,Martı scooter,Nakit
+2026-08-14,153.6,Market,Migros,Nakit
+2026-08-15,552.83,Eğlence,Müze girişi,Kredi Kartı
+2026-08-15,245.4,Faturalar,Su faturası,Kredi Kartı
+2026-08-15,98.42,Sağlık,Vitamin,Banka Kartı
+2026-08-15,56.06,Ulaşım,Martı scooter,Banka Kartı
+2026-08-15,461.48,Yeme-İçme,Burger,Kredi Kartı
+2026-08-16,22.71,Ulaşım,Dolmuş,Nakit
+2026-08-16,264.71,Yeme-İçme,Döner,Banka Kartı
+2026-08-17,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-08-17,388.73,Yeme-İçme,Burger,Banka Kartı
+2026-08-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-08-18,75.28,Ulaşım,Martı scooter,Banka Kartı
+2026-08-18,273.42,Yeme-İçme,Döner,Kredi Kartı
+2026-08-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-08-20,71.61,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-08-21,532.81,Eğlence,Steam oyun,Kredi Kartı
+2026-08-21,155.84,Ulaşım,Taksi,Nakit
+2026-08-21,429.85,Yeme-İçme,Burger,Kredi Kartı
+2026-08-22,691.14,Eğlence,Steam oyun,Banka Kartı
+2026-08-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-08-22,56.18,Ulaşım,Dolmuş,Nakit
+2026-08-22,134.83,Yeme-İçme,Kahve,Nakit
+2026-08-23,479.3,Eğitim,Sertifika sınavı,Banka Kartı
+2026-08-23,777.15,Eğlence,Bowling,Kredi Kartı
+2026-08-23,421.36,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-08-24,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-08-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-08-25,334.86,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-08-27,162.26,Yeme-İçme,Kahve,Kredi Kartı
+2026-08-30,1128.39,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-08-31,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-09-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-09-01,418.24,Market,Migros,Banka Kartı
+2026-09-01,1200.0,Sağlık,Spor salonu üyeliği,Banka Kartı
+2026-09-02,4500.0,Eğitim,Veri analizi bootcamp kaydı,Nakit
+2026-09-03,227.72,Market,Şok,Banka Kartı
+2026-09-04,752.4,Eğitim,İngilizce kursu taksiti,Kredi Kartı
+2026-09-04,323.19,Yeme-İçme,Döner,Kredi Kartı
+2026-09-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-09-06,82.12,Ulaşım,Martı scooter,Nakit
+2026-09-06,1069.32,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-09-07,840.3,Eğitim,Udemy kursu,Banka Kartı
+2026-09-07,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-09-09,114.81,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-09-10,245.44,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-09-10,301.47,Yeme-İçme,Döner,Kredi Kartı
+2026-09-11,158.64,Yeme-İçme,Kahve,Kredi Kartı
+2026-09-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-09-12,569.59,Faturalar,Elektrik faturası,Kredi Kartı
+2026-09-12,150.2,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-09-13,346.28,Market,CarrefourSA,Kredi Kartı
+2026-09-14,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-09-14,75.11,Ulaşım,Martı scooter,Banka Kartı
+2026-09-14,238.04,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-09-15,209.39,Faturalar,Su faturası,Kredi Kartı
+2026-09-15,119.61,Market,Pazar alışverişi,Kredi Kartı
+2026-09-15,346.76,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-09-17,309.53,Diğer,Kırtasiye,Nakit
+2026-09-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-09-18,168.49,Diğer,Hediye,Banka Kartı
+2026-09-18,214.23,Yeme-İçme,Kahve,Banka Kartı
+2026-09-19,348.36,Yeme-İçme,Burger,Nakit
+2026-09-20,358.68,Diğer,Hediye,Kredi Kartı
+2026-09-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-09-20,532.27,Market,Migros,Kredi Kartı
+2026-09-20,404.93,Ulaşım,Taksi,Nakit
+2026-09-21,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-09-21,351.77,Yeme-İçme,Döner,Banka Kartı
+2026-09-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-09-22,169.52,Yeme-İçme,Kahve,Kredi Kartı
+2026-09-24,231.98,Eğlence,Konser bileti,Kredi Kartı
+2026-09-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-09-26,289.46,Market,Pazar alışverişi,Banka Kartı
+2026-09-27,371.66,Ulaşım,Taksi,Banka Kartı
+2026-09-28,198.22,Diğer,Telefon tamiri,Kredi Kartı
+2026-09-28,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-09-29,1489.23,Giyim,Mont,Nakit
+2026-09-30,892.16,Giyim,Kazak,Banka Kartı
+2026-09-30,93.56,Yeme-İçme,Kahve,Kredi Kartı
+2026-10-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-10-01,1200.0,Sağlık,Spor salonu üyeliği,Banka Kartı
+2026-10-03,150.89,Market,CarrefourSA,Banka Kartı
+2026-10-04,201.21,Market,Migros,Kredi Kartı
+2026-10-04,418.77,Yeme-İçme,Döner,Banka Kartı
+2026-10-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-10-05,440.96,Diğer,Ev eşyası,Kredi Kartı
+2026-10-05,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-10-05,388.47,Yeme-İçme,Döner,Kredi Kartı
+2026-10-07,271.83,Eğlence,Konser bileti,Nakit
+2026-10-07,468.22,Yeme-İçme,Yemeksepeti siparişi,Nakit
+2026-10-08,295.43,Market,Şok,Nakit
+2026-10-09,229.08,Market,Pazar alışverişi,Kredi Kartı
+2026-10-09,283.29,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-10-10,279.73,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-10-10,662.83,Market,Şok,Kredi Kartı
+2026-10-11,328.66,Market,Migros,Kredi Kartı
+2026-10-11,80.88,Ulaşım,Martı scooter,Banka Kartı
+2026-10-11,204.32,Yeme-İçme,Burger,Nakit
+2026-10-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-10-12,652.59,Faturalar,Elektrik faturası,Kredi Kartı
+2026-10-12,866.22,Giyim,Ayakkabı,Banka Kartı
+2026-10-12,315.96,Sağlık,Diş kontrolü,Banka Kartı
+2026-10-12,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-10-12,323.6,Ulaşım,Taksi,Nakit
+2026-10-15,213.36,Faturalar,Su faturası,Kredi Kartı
+2026-10-16,104.65,Market,Pazar alışverişi,Kredi Kartı
+2026-10-17,493.7,Market,Pazar alışverişi,Banka Kartı
+2026-10-17,365.63,Yeme-İçme,Pizza siparişi,Kredi Kartı
+2026-10-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-10-18,111.46,Yeme-İçme,Simit & çay,Banka Kartı
+2026-10-19,317.48,Giyim,Tişört,Banka Kartı
+2026-10-19,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-10-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-10-20,295.48,Yeme-İçme,Öğle yemeği,Banka Kartı
+2026-10-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-10-23,468.81,Market,A101,Nakit
+2026-10-24,338.47,Eğlence,Müze girişi,Kredi Kartı
+2026-10-24,579.68,Market,Pazar alışverişi,Banka Kartı
+2026-10-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-10-25,1198.64,Giyim,Pantolon,Nakit
+2026-10-25,169.47,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-10-26,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-10-26,108.53,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-10-28,488.83,Yeme-İçme,Akşam yemeği - arkadaşlar,Banka Kartı
+2026-10-29,416.84,Market,BİM,Banka Kartı
+2026-10-30,29.95,Ulaşım,Dolmuş,Banka Kartı
+2026-10-31,762.59,Market,Pazar alışverişi,Kredi Kartı
+2026-10-31,253.49,Ulaşım,Taksi,Banka Kartı
+2026-10-31,360.39,Yeme-İçme,Döner,Nakit
+2026-11-01,13750.0,Kira,Aylık kira,Havale/EFT
+2026-11-01,1297.74,Market,Migros,Banka Kartı
+2026-11-01,1200.0,Sağlık,Spor salonu üyeliği,Kredi Kartı
+2026-11-01,264.24,Yeme-İçme,Burger,Nakit
+2026-11-02,307.11,Giyim,Ayakkabı,Kredi Kartı
+2026-11-02,116.97,Market,Pazar alışverişi,Kredi Kartı
+2026-11-02,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-11-03,167.31,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-11-05,149.99,Abonelikler,Netflix,Kredi Kartı
+2026-11-07,225.93,Yeme-İçme,Kahve,Kredi Kartı
+2026-11-08,140.21,Yeme-İçme,Kahve,Nakit
+2026-11-09,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
+2026-11-09,771.03,Yeme-İçme,Akşam yemeği - arkadaşlar,Nakit
+2026-11-10,759.33,Faturalar,Doğalgaz faturası,Kredi Kartı
+2026-11-10,269.49,Market,BİM,Kredi Kartı
+2026-11-11,135.87,Yeme-İçme,Simit & çay,Nakit
+2026-11-12,99.99,Abonelikler,Spotify,Kredi Kartı
+2026-11-12,633.12,Faturalar,Elektrik faturası,Kredi Kartı
+2026-11-12,233.58,Sağlık,Diş kontrolü,Banka Kartı
+2026-11-12,246.9,Yeme-İçme,Yemeksepeti siparişi,Kredi Kartı
+2026-11-13,477.15,Eğlence,Konser bileti,Banka Kartı
+2026-11-13,236.77,Yeme-İçme,Döner,Kredi Kartı
+2026-11-14,884.39,Diğer,Ev eşyası,Kredi Kartı
+2026-11-14,576.3,Market,Pazar alışverişi,Kredi Kartı
+2026-11-14,247.35,Yeme-İçme,Burger,Banka Kartı
+2026-11-15,251.79,Faturalar,Su faturası,Kredi Kartı
+2026-11-15,510.39,Giyim,Ayakkabı,Kredi Kartı
+2026-11-15,369.78,Market,Şok,Banka Kartı
+2026-11-15,78.12,Yeme-İçme,Simit & çay,Kredi Kartı
+2026-11-16,400.0,Ulaşım,İstanbulkart dolum,Nakit
+2026-11-17,439.68,Diğer,Kuaför,Kredi Kartı
+2026-11-17,442.29,Yeme-İçme,Pizza siparişi,Banka Kartı
+2026-11-18,39.99,Abonelikler,iCloud 200GB,Kredi Kartı
+2026-11-19,93.88,Diğer,Hediye,Banka Kartı
+2026-11-19,150.45,Market,CarrefourSA,Kredi Kartı
+2026-11-19,33.66,Ulaşım,Dolmuş,Banka Kartı
+2026-11-20,399.9,Faturalar,İnternet faturası,Kredi Kartı
+2026-11-20,129.59,Yeme-İçme,Simit & çay,Banka Kartı
+2026-11-21,586.53,Market,Şok,Banka Kartı
+2026-11-21,120.7,Yeme-İçme,Kahve,Banka Kartı
+2026-11-22,349.0,Faturalar,Telefon faturası,Kredi Kartı
+2026-11-22,285.19,Yeme-İçme,Döner,Banka Kartı
+2026-11-23,400.0,Ulaşım,İstanbulkart dolum,Kredi Kartı
+2026-11-24,329.78,Yeme-İçme,Burger,Kredi Kartı
+2026-11-25,79.99,Abonelikler,YouTube Premium,Kredi Kartı
+2026-11-25,141.38,Market,BİM,Kredi Kartı
+2026-11-25,652.36,Yeme-İçme,Akşam yemeği - arkadaşlar,Kredi Kartı
+2026-11-27,3100.0,Giyim,Efsane Cuma - mont & bot,Kredi Kartı
+2026-11-27,161.14,Yeme-İçme,Kahve,Kredi Kartı
+2026-11-28,264.34,Eğlence,Konser bileti,Banka Kartı
+2026-11-28,370.11,Market,Şok,Kredi Kartı
+2026-11-30,781.74,Market,CarrefourSA,Kredi Kartı
+2026-11-30,400.0,Ulaşım,İstanbulkart dolum,Banka Kartı
